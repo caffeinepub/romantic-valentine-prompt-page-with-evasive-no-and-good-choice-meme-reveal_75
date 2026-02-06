@@ -1,0 +1,29 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Subtle continuous animation for the “Yes! 💖” button",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "summary": "Add a subtle, continuous attention-drawing animation to the “Yes! 💖” button on the initial prompt screen that respects reduced motion and does not interfere with existing hover effects or the evasive No button.",
+      "acceptanceCriteria": [
+        "On the initial prompt screen, the “Yes! 💖” button has a subtle attention-drawing animation visible without user interaction.",
+        "The “Yes! 💖” button remains fully clickable and continues to scale on hover as it currently does.",
+        "The animation does not affect the positioning/click behavior of the evasive “No 😢” button.",
+        "If the user’s OS/browser has “prefers-reduced-motion” enabled, the “Yes! 💖” button animation is disabled or significantly reduced."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add a subtle continuous “attention” animation implemented via a pseudo-element (e.g., softly pulsing halo/ring) so it doesn’t override the button’s existing hover transform/transition. Include a prefers-reduced-motion media query to disable or significantly reduce the animation, and ensure the animated element uses pointer-events none so clicks are unaffected."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply the new CSS utility/class to the “Yes! 💖” button (or a wrapping element) on the initial prompt screen only, keeping the existing hover scale/shadow classes intact and ensuring no changes to the evasive “No 😢” button logic/positioning."
+        }
+      ]
+    }
+  ]
+}

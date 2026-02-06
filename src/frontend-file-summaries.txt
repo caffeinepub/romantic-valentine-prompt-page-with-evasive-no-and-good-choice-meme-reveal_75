@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Single-page Valentine's Day proposal component with an evasive \"No\" button that moves on hover and a \"Yes\" button with a subtle pulsing glow animation that reveals a success state with a meme image, featuring romantic animations and floating hearts background.",
+  "frontend/src/index.css": "Global styles with custom OKLCH romantic pink-and-white color palette (romantic-light, romantic-medium, romantic-accent, romantic-deep), custom animations for floating hearts, fade-in effects, and a new pulse-glow animation for the Yes button that respects reduced motion preferences.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic color tokens, Inter font family, and custom theme settings for the Valentine's Day aesthetic."
+}

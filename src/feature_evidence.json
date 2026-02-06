@@ -1,0 +1,24 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-a-subtle-continuous-animation-to-the-yes-button-on-the-initial-valentine-prompt-screen-e-g-gentle-pulse-bounce-to-make-it-feel-more-interactive-without-preventing-clicks-or-interfering-with-the-existing-hover-scale-and-shadow-transitions",
+      "featureTitle": "Add a subtle, continuous animation to the “Yes! 💖” button on the initial Valentine prompt screen (e.g., gentle pulse/bounce) to make it feel more interactive, without preventing clicks or interfering with the existing hover scale and shadow transitions.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

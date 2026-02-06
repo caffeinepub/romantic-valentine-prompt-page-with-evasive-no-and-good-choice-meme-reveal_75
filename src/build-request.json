@@ -1,0 +1,49 @@
+{
+  "kind": "build_request",
+  "title": "Add subtle animation to the Yes button",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "text": "Add a subtle, continuous animation to the “Yes! 💖” button on the initial Valentine prompt screen (e.g., gentle pulse/bounce) to make it feel more interactive, without preventing clicks or interfering with the existing hover scale and shadow transitions.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "Yeah add bit animation"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On the initial prompt screen, the “Yes! 💖” button has a subtle attention-drawing animation visible without user interaction.",
+        "The “Yes! 💖” button remains fully clickable and continues to scale on hover as it currently does.",
+        "The animation does not affect the positioning/click behavior of the evasive “No 😢” button.",
+        "If the user’s OS/browser has “prefers-reduced-motion” enabled, the “Yes! 💖” button animation is disabled or significantly reduced."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend immutable paths must not be edited: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui.",
+    "Keep existing Valentine flow unchanged: initial prompt with Yes/No, evasive No behavior, and Yes reveals the existing meme image."
+  ],
+  "nonGoals": [
+    "No backend changes (Motoko actor remains unchanged).",
+    "No new pages or routing changes.",
+    "No changes to the existing 'Good choice' meme image asset or its rendering path."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
